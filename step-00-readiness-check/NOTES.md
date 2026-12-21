@@ -20,7 +20,7 @@ PowerShell blocked the unsigned `npx.ps1` script. I ran `npx.cmd wrangler --vers
 
 | Check | Passed? | What I read | Evidence and remaining work |
 | --- | --- | --- | --- |
-| Git and GitHub | In progress | Output of `git remote -v` and the GitHub Desktop changes view | I confirmed that `origin` points to my fork and reviewed my notes in the correct local copy. I still need to commit the final notes, tag the commit `step-00-done`, push to my fork, and verify both the commit and the tag on GitHub. |
+| Git and GitHub | Yes | Output of `git remote -v` and the GitHub Desktop changes view | I confirmed that `origin` points to my fork and reviewed my notes in the correct local copy. GitHub verification on 21 December 2026 confirmed that the notes commit `42842c6` and the tag `step-00-done` both point to the same revision on my fork. |
 | Terminal | Yes | PowerShell commands and their output | I used `cd` to enter the Step 00 folder and checked all four required tool versions. I set `STOCKROOM_ENV` to `dev` in one PowerShell session and confirmed that a newly opened session had no value for it. |
 | Reading TypeScript | Yes, with guidance | The `checkStock` function | I traced three cases. Input validation rejects a quantity of `2.5` because it requires a whole number. The function waits for the response at `await fetch(...)`. An HTTP 404 produces the message `Stock service answered 404`. |
 | HTTP and JSON | Yes | GitHub's response for the bootcamp repository | I identified the status `200 OK`, the content type `application/json; charset=utf-8`, and the default branch `main`. I predicted a 404 response for a repository that does not exist. |
