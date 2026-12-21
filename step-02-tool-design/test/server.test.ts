@@ -4,6 +4,7 @@ import { z } from "zod";
 
 async function request(method: string, name?: string, args = {}) {
   const version = "2026-07-28";
+  if (!worker.default) throw new Error("The Worker needs a default entrypoint for MCP requests.");
   const response = await worker.default.fetch("http://localhost/mcp", {
     method: "POST",
     headers: {
@@ -109,4 +110,31 @@ it.each([
   expect(result.isError).toBe(true);
   expect(result.content[0].text).toMatch(/title|body|orgId|id|limit/i);
   expect(await env.NOTES.list()).toEqual(before);
+});
+
+it("shows IDs, titles and cursors to text-only clients without listing note bodies", async () => {
+  const saved = await Promise.all(["Karachi Foods", "Lahore Foods"].map(title =>
+    success("create_note", { title, body: sample.body })));
+  try {
+    const first = await call("list_notes", { limit: 1 });
+    const { notes, nextCursor } = z.object({
+      notes: z.array(z.object({ title: z.string(), id: z.uuidv4() })).length(1),
+      nextCursor: z.string().min(1),
+    }).parse(first.structuredContent);
+    const { id, title } = notes[0];
+    const text = first.content[0].text;
+    expect(text).toContain(id);
+    expect(text).toContain(title);
+    expect(text).toContain(nextCursor);
+    expect(text).not.toContain(sample.body);
+    const read = await call("get_note", { id });
+    expect(read.content[0].text).toContain(title);
+    expect(read.content[0].text).toContain(sample.body);
+    const preview = await call("delete_note", { id });
+    expect(preview.content[0].text).toContain(id);
+    expect(preview.content[0].text).toContain(title);
+    expect(preview.structuredContent).toMatchObject({ deleted: false });
+  } finally {
+    await Promise.all(saved.map(item => env.NOTES.delete("note:" + item.id)));
+  }
 });

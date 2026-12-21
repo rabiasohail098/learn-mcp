@@ -4,11 +4,14 @@
     "lib": ["ES2022"],
     "module": "ESNext",
     "moduleResolution": "bundler",
-    "types": ["./worker-configuration.d.ts", "node"],
+    "types": ["node"],
     "strict": true,
     "isolatedModules": true,
     "noEmit": true,
     "skipLibCheck": true
   },
-  "include": ["src/**/*.ts", "test/**/*.ts", "examples/**/*.ts", "vitest.config.ts", "worker-configuration.d.ts"]
+  "include": [
+    "src/**/*.ts", "test/**/*.ts", "examples/**/*.ts",
+    "cloudflare.config.ts", "vite.config.ts", "vitest.config.ts", ".cloudflare/types"
+  ]
 }

@@ -16,7 +16,7 @@
 - [x] GitHub par `step-01-done` tag ka commit `e762e24` verify karein.
 - [x] Step 02 ki 11 files commit `440c116` mein GitHub par apne fork ki `main` branch par verify ho gayi hain. Completion tag abhi baqi hai.
 - [x] [GitHub fork](https://github.com/rabiasohail098/learn-mcp) par Sync fork aur Update branch verify hue. Merge `ce12347` mein Step 01 aur Step 02 ka code, tests aur notes mehfooz hain.
-- [ ] GitHub Desktop mein Pull origin karein aur local main verify karein. Agar conflict dikhe to apne changes discard na karein.
+- [x] Pull origin verify ho gaya. Local `main` mein fork ka merge `ce12347` shamil hai.
 
 ## Step 02 mein kya banana hai
 
@@ -32,12 +32,27 @@ Sales rep ki baat ko sahi tool se jorna hai. Misal ke taur par "Friday ko Karach
 
 ## Step 02 ko live karna aur submit karna
 
-- [ ] Sync ke baad updated instructions dekhein. Maujooda project Wrangler use karta hai. [Upstream guide](https://github.com/panaversity/learn-mcp/blob/9175eaf/AGENTS.md#copying-a-step) mein Cloudflare CLI ka tareeqa diya hai. Existing config badalne se pehle ijazat lein aur migration ka dry run review karein.
-- [ ] Approval ke baad Step 02 ke liye alag KV namespace aur NOTES binding verify karein. Cloudflare par deploy karke live /mcp URL test karein. Login nahi hai, sirf farzi data use karein.
-- [ ] Live URL [NOTES.md](NOTES.md) ki pehli line par likhein.
-- [ ] Claude mein paanch prompts azmayein aur tool call ka screenshot `claude.png` ke naam se save karein.
-- [ ] ChatGPT mein wohi prompts alag demo title se azmayein aur `chatgpt.png` save karein.
+- [x] Cloudflare CLI migration ka dry run, Vite setup, typecheck, 10 tests aur local Inspector checks pass hue. Purani settings local backup mein hain.
+- [x] Step 02 ka alag KV `learn-mcp-step-02-notes` bind hua. Public Worker par chaaron tools MCP Inspector se verify hue. Sirf farzi data use karein.
+- [x] [Live MCP URL](https://learn-mcp-step-02.rabiasohail1209.workers.dev/mcp) [NOTES.md](NOTES.md) ki pehli line par hai.
+- [x] Claude Test 1 — Stockroom Step 02 ne `create_note` se Karachi Foods ka demo note save kiya aur ID di. Screenshot mein request aur response verify hue.
+- [x] Step 02 ka response fix deploy hua (`50f8754c`). 11 tests pass hue. Live `list_notes` ne text mein Karachi Foods ka title aur ID diye. `get_note` ne poora note dikhaya.
+- [x] Claude Test 2 — Aapne confirm kiya ke redeploy ke baad nayi chat mein `list_notes` se title aur ID dono mile.
+- [x] Claude Test 3 — Aapke share kiye hue result mein `get_note` se Karachi Foods ka sahi title, poora message aur creation time (22 December 2026, 3:20 AM PKT) mile.
+- [x] Test 4 ki tayyari — Lahore Traders, Islamabad Mart aur Multan Store ke teen demo notes save hue. Live server par do pages mein do do notes aur chaar alag IDs verify huin.
+- [x] Claude Test 4 — Dono calls mein limit 2 thi. Doosri call mein cursor use hua. Page 1 par Islamabad Mart aur Lahore Traders, page 2 par Multan Store aur Karachi Foods mile. Chaaron IDs alag thin.
+- [x] Claude Test 5a — Karachi Foods ke preview mein title aur ID match hue. Tool ne `deleted: false` diya aur Claude ne confirmation maangi.
+- [x] Claude Test 5b — Tasdeeq ke baad Karachi Foods ki wahi ID aur `deleted: true` mile. Screenshot mein Islamabad Mart, Lahore Traders aur Multan Store baqi hain. Live server par bhi teen notes mile aur purani ID par note nahin mila.
+- [x] Claude ke 8 screenshots private URLs aur desktop details crop kar ke save kiye. [claude.png](claude.png) main proof hai. [NOTES.md](NOTES.md#claude-screenshots) mein sab ke links hain.
+- [x] ChatGPT Test 1 — Faisalabad Traders ka note save hua. Screenshot mein title, ID aur confirmation maujood hain. Live server par bhi title aur message verify hue.
+- [x] Private URL crop karke [chatgpt.png](chatgpt.png) save kiya.
+- [x] ChatGPT Test 2 — [List ka screenshot](chatgpt-02-list.png) mein limit 5 ke saath chaaron demo notes ke titles aur alag IDs dikh rahi hain.
+- [x] ChatGPT Test 3 — [Faisalabad Traders ka note](chatgpt-03-get-note.png) ID se mila. Title, poora message aur waqt (22 December 2026, 3:51:43 AM PKT) match hue.
+- [x] ChatGPT Test 4 — [Pagination](chatgpt-04-pagination.png) mein dono pages par 2, 2 notes mile. Chaaron IDs alag thin. Live server se bhi pehle page ka cursor use karke doosra page verify kiya.
+- [x] ChatGPT Test 5a — [Confirmation screen](chatgpt-05-confirmation.png) par Faisalabad Traders ka sahi title aur ID nazar aaye. ChatGPT ne ijazat maangi. Live read se tasdeeq hui ke note abhi maujood tha.
+- [x] ChatGPT Test 5b — [Deletion ka screenshot](chatgpt-06-delete-confirmed.png) mein Faisalabad Traders ki deletion aur baqi teen notes dikh rahe hain. Live check mein purani ID nahi mili aur baqi teenon IDs match huin.
 - [ ] Screenshots mein private details aur commit mein secrets check karein. Code, notes aur dono screenshots apne fork par push karein.
-- [ ] Reflection mein apne alfaaz mein likhein ke kya seekha, mushkil kaise hal ki aur ab khud kya seekhengi. Is update ko bhi final commit mein shamil karein.
+- [x] Step 02 ke kaam, Claude ke response fix aur Step 03 ke learning goal par English [reflection](NOTES.md#reflection) likhi gayi.
+- [ ] Reflection parh kar apne tajurbe aur agle learning goal ki tasdeeq karein. Final commit mein shamil karein.
 - [ ] Final Step 02 commit par `step-02-done` tag bana kar Push origin karein.
 - [ ] [Submission form](https://forms.gle/u1m8F7UjDJxk3J9M6) mein fork URL, aakhri mukammal step aur uska live URL dein ya pehle wala response update karein.
