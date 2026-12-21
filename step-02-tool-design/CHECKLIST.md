@@ -14,8 +14,9 @@
 - [x] Local tag `step-01-done` commit `e762e24` par hai.
 - [x] GitHub par apne fork ki main branch mein dono commits verify karein.
 - [x] GitHub par `step-01-done` tag ka commit `e762e24` verify karein.
-- [ ] Step 02 ka local kaam alag commit mein save karein. Abhi done tag na lagayein.
-- [ ] [Apne fork](https://github.com/rabiasohail098/learn-mcp) par Sync fork → Update branch karein. GitHub Desktop mein Fetch origin → Pull origin karein. Agar conflict dikhe to apne changes discard na karein.
+- [x] Step 02 ki 11 files commit `440c116` mein GitHub par apne fork ki `main` branch par verify ho gayi hain. Completion tag abhi baqi hai.
+- [x] [GitHub fork](https://github.com/rabiasohail098/learn-mcp) par Sync fork aur Update branch verify hue. Merge `ce12347` mein Step 01 aur Step 02 ka code, tests aur notes mehfooz hain.
+- [ ] GitHub Desktop mein Pull origin karein aur local main verify karein. Agar conflict dikhe to apne changes discard na karein.
 
 ## Step 02 mein kya banana hai
 
