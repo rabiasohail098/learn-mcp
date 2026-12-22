@@ -1,0 +1,29 @@
+{
+  "name": "learn-mcp-step-03",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Stockroom's remote MCP server for shared demo sales notes.",
+  "type": "module",
+  "scripts": {
+    "dev": "cf dev",
+    "typecheck": "cf workers types && tsc --noEmit",
+    "test": "vitest run",
+    "test:stream": "node test/stream.ts",
+    "deploy": "cf deploy",
+    "build": "cf build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "agents": "0.35.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "2.2.2",
+    "@cloudflare/vitest-plugin": "1.13.2",
+    "@types/node": "24.10.1",
+    "cf": "1.2.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
+  }
+}
