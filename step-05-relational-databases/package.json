@@ -1,0 +1,41 @@
+{
+  "name": "learn-mcp-step-05",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Stockroom's remote MCP server for read-only sales reporting with company membership and OAuth.",
+  "type": "module",
+  "scripts": {
+    "dev": "cf dev",
+    "db:local": "cf d1 migrations apply 7dcb0148-d84c-4256-bb71-c8a66a08204f --local --dir ./migrations",
+    "typecheck": "cf workers types && tsc --noEmit",
+    "test": "node test/postgres.ts",
+    "test:stream": "node test/stream.ts",
+    "db:migrate": "node --env-file=.dev.vars db/manage.ts migrate",
+    "db:seed": "node --env-file=.dev.vars db/manage.ts seed",
+    "db:check": "node --env-file=.dev.vars db/manage.ts check",
+    "deploy": "cf deploy",
+    "build": "cf build"
+  },
+  "dependencies": {
+    "@better-auth/cimd": "1.7.31",
+    "@better-auth/mcp": "1.7.31",
+    "@modelcontextprotocol/server": "2.4.0",
+    "agents": "0.35.0",
+    "@neondatabase/serverless": "1.2.2",
+    "better-auth": "1.7.31",
+    "pg": "8.23.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "2.2.2",
+    "@cloudflare/vitest-plugin": "1.13.2",
+    "@types/node": "24.10.1",
+    "@types/pg": "8.23.1",
+    "auth": "1.7.31",
+    "cf": "1.2.0",
+    "embedded-postgres": "18.7.0-beta.19",
+    "typescript": "7.0.2",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
+  }
+}
