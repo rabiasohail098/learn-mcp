@@ -8,6 +8,8 @@ Practice questions for step 12.
 Use the practice-questions skill for the book's questions for step 07.
 ```
 
+**Without Claude:** every step's questions also have [their own page](https://panaversity.github.io/learn-mcp/practice/), and so do Mock A and Mock B. A case stays on the screen beside its questions, and you see the answer and the reasons after each one (in a mock, only at the end). Use the page to answer, and the skill when you want an explanation, more questions or the book's quizzes.
+
 ## How a session goes
 
 1. It finds the questions from your words: a class gives its steps in order, and a step gives its fifteen questions (ten in steps 22 to 24).
@@ -26,7 +28,7 @@ The practice questions aren't graded. Answer each on your own first: the point i
 
 ## What it never does
 
-**It can run step 24's Mock A and Mock B as timed sittings.** Say `Mock A` when you are ready for 120 minutes in one go: the skill starts the clock, shows one question at a time, records your answer with no verdict and no help of any kind, and only when you finish gives your score, then goes through each question you missed and answers your questions. Your answers are saved in `step-24-timed-practice/work/mock/my-answers.md`, where your step 22 scorer reads them. You can also sit the mocks on paper, with every AI app closed. Either way, never paste or copy a mock question into a chat or a file yourself ([SUBMITTING, section 9](../SUBMITTING.md#9-how-each-step-is-graded)). **It never opens the book's Connector sample exam**, which you sit in the book, on your own.
+**It can run step 24's Mock A and Mock B as timed sittings.** Say `Mock A` when you are ready for 120 minutes in one go: the skill starts the clock, shows one question at a time, records your answer with no verdict and no help of any kind, and only when you finish gives your score, then goes through each question you missed and answers your questions. Your answers are saved in `step-24-timed-practice/work/mock/my-answers.md`, where your step 22 scorer reads them. You can also sit the mocks on [their own pages](https://panaversity.github.io/learn-mcp/practice/) or on paper, with every AI app closed. Either way, never paste or copy a mock question into a chat or a file yourself ([SUBMITTING, section 9](../SUBMITTING.md#9-how-each-step-is-graded)). **It never opens the book's Connector sample exam**, which you sit in the book, on your own.
 
 ## Setting it up
 

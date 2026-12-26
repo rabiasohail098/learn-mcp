@@ -1,0 +1,97 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f6f7f9, #111418);
+  --panel: light-dark(#ffffff, #191d23);
+  --case: light-dark(#fbf8f1, #1d1f22);
+  --text: light-dark(#1b1f24, #e8eaed);
+  --soft: light-dark(#59626e, #a4adb8);
+  --line: light-dark(#d9dee5, #323941);
+  --accent: light-dark(#1f5fbf, #8ab4f8);
+  --accent-bg: light-dark(#e9f1fd, #1f2d44);
+  --good: light-dark(#17703a, #7fd39b);
+  --good-bg: light-dark(#e6f5ec, #17301f);
+  --bad: light-dark(#a92b25, #f2a29c);
+  --bad-bg: light-dark(#fcebea, #3a1d1c);
+  --mark: light-dark(#ffe3b0, #5a4214);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 system-ui, sans-serif; }
+a { color: var(--accent); }
+h1, h2, h3 { line-height: 1.25; text-wrap: balance; }
+code { font: .9em ui-monospace, monospace; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 0 .25em; overflow-wrap: anywhere; }
+pre { font: .85em/1.5 ui-monospace, monospace; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 12px; overflow-x: auto; }
+button { font: inherit; color: inherit; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 16px; min-height: 44px; cursor: pointer; }
+button.main { background: var(--accent); border-color: var(--accent); color: light-dark(#fff, #10151c); font-weight: 600; }
+button:disabled { opacity: .45; cursor: default; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.page { max-width: 46rem; margin: 0 auto; padding: 32px 20px 64px; }
+.page h1 { margin: 0 0 8px; font-size: 1.7rem; }
+.page ol.sets { list-style: none; padding: 0; }
+.page ol.sets a { display: block; padding: 12px 4px; border-top: 1px solid var(--line); text-decoration: none; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+textarea { width: 100%; font: .85em/1.5 ui-monospace, monospace; background: var(--panel); color: inherit; border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+
+/* The test fills the window. Each pane scrolls by itself, so the case never leaves the screen. */
+.test { height: 100dvh; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 1fr) auto; }
+.bar { display: flex; align-items: center; gap: 16px; padding: 10px 20px; background: var(--panel); border-bottom: 1px solid var(--line); }
+.bar h1 { font-size: 1rem; margin: 0; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar span { color: var(--soft); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.bar .late { color: var(--bad); font-weight: 600; }
+.map { display: flex; gap: 6px; padding: 8px 20px; overflow-x: auto; background: var(--panel); border-bottom: 1px solid var(--line); }
+.map button { flex: none; min-width: 40px; min-height: 40px; padding: 0 6px; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.map [data-s=answered] { background: var(--accent-bg); }
+.map [data-s=right] { background: var(--good-bg); color: var(--good); }
+.map [data-s=missed] { background: var(--bad-bg); color: var(--bad); }
+.map [aria-current] { border: 2px solid var(--accent); font-weight: 700; }
+.map .gap { flex: none; width: 8px; }
+.panes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 0; }
+.panes.alone { grid-template-columns: minmax(0, 1fr); }
+.case, .question { overflow-y: auto; padding: 20px 28px 32px; min-height: 0; }
+.case { background: var(--case); border-right: 1px solid var(--line); }
+.case > *, .question > * { max-width: 40rem; margin-inline: auto; }
+.case h2 { font-size: 1.2rem; margin-top: 0; }
+.case h3 { font-size: 1rem; margin-bottom: 4px; }
+.case ol { padding-left: 1.6em; }
+.case li { padding: 4px 6px; border-radius: 6px; }
+.case li.decides { background: var(--mark); }
+.question { background: var(--panel); }
+.question h2 { font-size: .95rem; color: var(--soft); font-weight: 600; margin: 0 auto 8px; }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+legend { padding: 0; }
+.option { display: flex; gap: 12px; padding: 12px 14px; margin: 10px 0; border: 1px solid var(--line); border-radius: 10px; cursor: pointer; }
+.option:has(input:checked) { border-color: var(--accent); background: var(--accent-bg); }
+.option:has(input:focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; }
+.option.option.right { border-color: var(--good); background: var(--good-bg); }
+.option.option.missed { border-color: var(--bad); background: var(--bad-bg); }
+.option input { flex: none; width: 18px; height: 18px; margin: 4px 0 0; accent-color: var(--accent); }
+.option small { display: block; font-weight: 600; }
+.why { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 4px; }
+.why h3 { margin-bottom: 4px; }
+.why .yes { color: var(--good); }
+.why .no { color: var(--bad); }
+.foot { display: flex; gap: 10px; padding: 10px 20px; background: var(--panel); border-top: 1px solid var(--line); }
+.foot .push { margin-left: auto; }
+
+/* A narrow window: the case on top, the question under it, both on the screen. */
+@media (max-width: 860px) and (orientation: portrait) {
+  body { font-size: 16px; }
+  .panes { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 2fr) minmax(0, 3fr); }
+  .panes.alone { grid-template-rows: minmax(0, 1fr); }
+  .case { border-right: 0; border-bottom: 3px solid var(--line); }
+  .case, .question { padding: 14px 18px 20px; }
+  .bar, .map, .foot { padding-inline: 12px; }
+  .foot button { padding-inline: 10px; }
+}
+
+/* A phone on its side: the two panes stay side by side, and the bars get thinner. */
+@media (max-height: 500px) {
+  body { font-size: 15px; }
+  .bar, .foot { padding-block: 4px; }
+  .map { padding-block: 4px; }
+  .case, .question { padding: 10px 16px 14px; }
+}
+
