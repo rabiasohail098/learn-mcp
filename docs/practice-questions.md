@@ -11,7 +11,7 @@ Use the practice-questions skill for the book's questions for step 07.
 ## How a session goes
 
 1. It finds the questions from your words: a class gives its steps in order, and a step gives its fifteen questions (ten in steps 22 to 24).
-2. It shows **one question at a time, word for word**, and waits. Before you answer it gives no help at all: no hints, no meanings. Choose your best answer first, even a guess.
+2. It shows **one question at a time, word for word**, and waits. If the question shares a case with others, it shows the case again above it, so you never scroll back. Before you answer it gives no help at all: no hints, no meanings. Choose your best answer first, even a guess.
 3. Code checks your answer against the bootcamp's key (Claude never decides it). Then Claude says if you were right, why the right answer is right, why your choice was wrong, and which book lesson to read.
 4. Now ask anything: what a word means, what the scenario said, what each option meant, or an explanation in Urdu or Roman Urdu.
 5. At the end you get your score by exam domain and your `Practice: 1 B, 2 D, …` line for the step's `NOTES.md`, which [step 22](../step-22-know-the-exam/)'s scorer reads.
@@ -20,7 +20,7 @@ The practice questions aren't graded. Answer each on your own first: the point i
 
 ## More questions
 
-- **The book's own quizzes.** Every lesson in the book ends with a *Check yourself* quiz. The skill copies the quizzes of a step's *Learn first* lessons, with the book's answers, and runs them the same way.
+- **The book's own quizzes.** Most lessons in the book end with *Check yourself*: short cases, each with a few questions. The skill copies the cases and questions of a step's *Learn first* lessons, with the book's answers, and runs them the same way.
 - **New questions.** Ask for more ("write 10 more questions for step 08") and Claude writes a set on that step's lessons only, with its key written first and checked by code before you see a question. They are Claude-written, and their keys aren't checked by an expert.
 - **A new mock.** Ask for one ("make me a new mock") and it writes 70 questions in the Connector sample exam's domain counts, and runs it as a timed 2-hour sitting with no help until the end. A generated mock never counts toward step 24's readiness gate.
 
@@ -30,6 +30,6 @@ The practice questions aren't graded. Answer each on your own first: the point i
 
 ## Setting it up
 
-The skill reads the book from its website, [agentfactory.panaversity.org](https://agentfactory.panaversity.org/). In **Settings → Capabilities**, turn on code execution and allow network access for code, with `agentfactory.panaversity.org` among the allowed domains (or all domains). Then start a new chat. The first time in a chat it runs its self-test (23 tests); if that fails, don't trust it.
+The skill reads the book from its website, [agentfactory.panaversity.org](https://agentfactory.panaversity.org/). In **Settings → Capabilities**, turn on code execution and allow network access for code, with `agentfactory.panaversity.org` among the allowed domains (or all domains). Then start a new chat. The first time in a chat it runs its self-test (37 tests); if that fails, don't trust it.
 
 In the chat tab the skill can't see your folder. Attach the step's `README.md` when it asks, or run it in a thread of your Claude project instead.
