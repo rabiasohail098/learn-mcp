@@ -8,7 +8,7 @@ Practice questions for step 12.
 Use the practice-questions skill for the book's questions for step 07.
 ```
 
-**Without Claude:** every step's questions also have [their own page](https://panaversity.github.io/learn-mcp/practice/), and so do Mock A and Mock B. A case stays on the screen beside its questions, and you see the answer and the reasons after each one (in a mock, only at the end). Use the page to answer, and the skill when you want an explanation, more questions or the book's quizzes.
+**Without Claude:** every step's questions also have [their own page](https://panaversity.github.io/learn-mcp/practice/), and so do Mock A and Mock B. A case stays on the screen beside its questions, and you choose whether to see the answers after each question or at the end (in a mock, only at the end). Use the page to answer, and the skill when you want an explanation, more questions or the book's quizzes.
 
 ## How a session goes
 
