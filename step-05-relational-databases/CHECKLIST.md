@@ -31,7 +31,7 @@
 
 ## Submission
 
-- [ ] Fork sync aur GitHub Desktop mein diff check karein. Koi secret ya private URL shamil na ho.
-- [ ] Step 05 ka code, notes aur cropped proof apne fork par commit aur push karein.
-- [ ] Reflection ki teen lines apne alfaaz mein likhein aur final changes push karein.
-- [ ] GitHub Desktop se `step-05-done` tag bana kar push karein.
+- [X] Fork sync aur GitHub Desktop mein diff check karein. Koi secret ya private URL shamil na ho.
+- [X] Step 05 ka code, notes aur cropped proof apne fork par commit aur push karein.
+- [X] Reflection ki teen lines apne alfaaz mein likhein aur final changes push karein.
+- [X] GitHub Desktop se `step-05-done` tag bana kar push karein.
