@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "types": ["node", "@cloudflare/vitest-plugin/types"],
+    "strict": true,
+    "isolatedModules": true,
+    "allowImportingTsExtensions": true, "noEmit": true,
+    "skipLibCheck": true
+  },
+  "include": [
+    "src/**/*.ts", "test/**/*.ts", "db/**/*.ts",
+    "auth.schema.ts", "cloudflare.config.ts", "vite.config.ts", "vitest.config.ts", ".cloudflare/types"
+  ]
+}
