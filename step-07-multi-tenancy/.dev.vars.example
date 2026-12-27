@@ -1,0 +1,5 @@
+BETTER_AUTH_URL=http://127.0.0.1:8787
+BETTER_AUTH_SECRET=replace-with-a-new-local-secret
+DATABASE_URL=
+# Optional owner connection for migrations and seeding only
+MIGRATION_DATABASE_URL=
