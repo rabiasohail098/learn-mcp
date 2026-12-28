@@ -1,0 +1,14 @@
+[
+  { "id": "acme-01", "orgId": "acme", "question": "How long do customers have to request a refund?", "expectedDocumentId": "returns", "expectedLine": 1, "shouldAbstain": false },
+  { "id": "acme-02", "orgId": "acme", "question": "What is the policy for damaged goods?", "expectedDocumentId": "returns", "expectedLine": 2, "shouldAbstain": false },
+  { "id": "acme-03", "orgId": "acme", "question": "Can a wholesale order receive a discount?", "expectedDocumentId": "discounts", "expectedLine": 1, "shouldAbstain": false },
+  { "id": "acme-04", "orgId": "acme", "question": "Which products are seasonal?", "expectedDocumentId": "catalog", "expectedLine": 3, "shouldAbstain": false },
+  { "id": "acme-05", "orgId": "acme", "question": "Can I approve a new supplier?", "expectedDocumentId": "", "expectedLine": 0, "shouldAbstain": true },
+  { "id": "acme-06", "orgId": "acme", "question": "What is the delivery cut-off time?", "expectedDocumentId": "shipping", "expectedLine": 2, "shouldAbstain": false },
+  { "id": "beta-01", "orgId": "beta", "question": "How long do customers have to request a refund?", "expectedDocumentId": "returns", "expectedLine": 1, "shouldAbstain": false },
+  { "id": "beta-02", "orgId": "beta", "question": "What happens when an item arrives damaged?", "expectedDocumentId": "returns", "expectedLine": 2, "shouldAbstain": false },
+  { "id": "beta-03", "orgId": "beta", "question": "Does the company offer bulk pricing?", "expectedDocumentId": "discounts", "expectedLine": 1, "shouldAbstain": false },
+  { "id": "beta-04", "orgId": "beta", "question": "Which products are seasonal?", "expectedDocumentId": "catalog", "expectedLine": 3, "shouldAbstain": false },
+  { "id": "beta-05", "orgId": "beta", "question": "Can I approve a new supplier?", "expectedDocumentId": "", "expectedLine": 0, "shouldAbstain": true },
+  { "id": "beta-06", "orgId": "beta", "question": "When is the delivery cut-off?", "expectedDocumentId": "shipping", "expectedLine": 2, "shouldAbstain": false }
+]

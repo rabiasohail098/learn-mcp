@@ -1,0 +1,10 @@
+BETTER_AUTH_URL=http://127.0.0.1:8787
+BETTER_AUTH_SECRET=replace-with-a-new-local-secret
+# Local-only Hyperdrive simulation targets; never commit real connection strings.
+STOCKROOM_TEST_URL=
+STOCKROOM_ENTERPRISE_TEST_URL=
+# Optional owner connection for migrations and seeding only
+MIGRATION_DATABASE_URL=
+WORKERS_AI_API_TOKEN=replace-with-a-workers-ai-api-token-for-db-embed-only
+CLOUDFLARE_ACCOUNT_ID=replace-with-your-cloudflare-account-id
+POLICY_ORG_IDS=company-id-one,company-id-two
